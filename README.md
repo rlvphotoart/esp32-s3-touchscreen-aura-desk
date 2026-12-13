@@ -4,6 +4,8 @@ An internet-connected desk dashboard with the original **Horizon** interface, bu
 
 **Current firmware: 1.0.7** · [Browser autocomplete update](https://github.com/rlvphotoart/esp32-s3-touchscreen-aura-desk/releases/tag/v1.0.7) · [Setup and manual](docs/AURA_DESK.md) · [API catalog](docs/PUBLIC_API_SERVICES.md) · [Resolved Issues](https://github.com/rlvphotoart/esp32-s3-touchscreen-aura-desk/issues?q=is%3Aissue%20is%3Aclosed%20label%3Ahistory)
 
+> **New: [Hearth Home 1.0.4](#hearth-home--the-same-board-by-the-front-door)** — a second firmware for this board, made for the hallway: what to bring, the drive to work, the household list and a watch over your internet. Installs from AURA's browser page, no cable needed.
+
 **1.0.7 autocompletes API setup in the browser companion.** Selecting a ready-to-use service fills its public HTTPS address and JSON field immediately. Review the reading, then press **Save widget**. The default **Ready-to-use APIs only** view includes verified Meteo.lt and Jolpica F1 defaults; turn it off to explore the full discovery catalog. Install the application through the existing HTTPS update form over Wi-Fi; no serial cable is needed. [Autocomplete update and verification](docs/BROWSER_AUTOCOMPLETE_1.0.7.md)
 
 AURA connects to your 2.4 GHz Wi-Fi router and puts the clock, weather, air quality, reference exchange rates, timers and your own API readings on the touchscreen. Its local HTTPS browser companion manages settings, searches public APIs and installs application updates.
@@ -12,13 +14,25 @@ AURA connects to your 2.4 GHz Wi-Fi router and puts the clock, weather, air qual
 | ---: | ---: | ---: | ---: |
 | **500** | **50** | **124** | **2** |
 
-## Also in this repository: Hearth Home
+## Hearth Home — the same board, by the front door
 
-**[Hearth Home](docs/HEARTH_HOME.md)** is a second firmware for the same board, made for the hallway instead of the desk: weather advice for leaving the house, the drive to work, a door checklist, bills, reminders and bin days, shopping and to-do lists, and a network guardian with uptime history, outages, a speed test, new-device alerts and a guest Wi-Fi QR code. It installs from AURA's browser companion without a cable and keeps your Wi-Fi and display settings. Current version **1.0.4**; source in [`firmware/HearthHome`](firmware/HearthHome).
+**[Hearth Home](docs/HEARTH_HOME.md)** turns the AURA hardware into a hallway companion. It opens on the **Door** screen, so everything you need before leaving is one glance away. **Current version 1.0.4** · [Manual, validation and limits](docs/HEARTH_HOME.md) · [Source](firmware/HearthHome)
 
-| Door | House | Network |
-| --- | --- | --- |
-| ![Hearth Home door screen](artifacts/hearth-1.0.4/door.png) | ![Hearth Home house screen](artifacts/hearth-1.0.4/house_due.png) | ![Hearth Home network screen](artifacts/hearth-1.0.4/network.png) |
+| Door — before you leave | House — what's due | Network — your internet |
+| :---: | :---: | :---: |
+| ![Hearth Home Door screen: clock, weather advice, drive time, checklist](artifacts/hearth-1.0.4/door.png) | ![Hearth Home House screen: bills, reminders and bin days](artifacts/hearth-1.0.4/house_due.png) | ![Hearth Home Network screen: 24-hour availability and speed](artifacts/hearth-1.0.4/network.png) |
+| **Shopping and to-do** | **Devices on your Wi-Fi** | **Guest Wi-Fi in one scan** |
+| ![Hearth Home shopping list](artifacts/hearth-1.0.4/house_shopping.png) | ![Hearth Home device list with a new device](artifacts/hearth-1.0.4/devices.png) | ![Hearth Home guest Wi-Fi QR code](artifacts/hearth-1.0.4/guest_qr.png) |
+
+| Screen | What it gives you |
+| --- | --- |
+| **Door** | Clock and weather with plain advice (*Umbrella*, *Jacket*, *Icy roads*…), the typical drive to work with arrival time, a *Before you go* checklist that resets every morning, and today's due items or which bin goes out tonight. |
+| **House** | Bills, recurring reminders and bin days with a **Done** button; shopping and to-do lists with an on-screen keyboard. |
+| **Network** | Internet checks every 20 s, 24-hour and 7-day availability, an outage log, an on-device speed test, new-device alerts and a guest Wi-Fi QR code. |
+| **Browser companion** | Edit everything from a phone: lists, bills, bins, checklist, commute, device names, guest network and updates. |
+| **Night mode** | Nearly dark from 23:00 to 06:00 until touched. |
+
+**Switching is reversible.** Upload `HearthHome.ino.bin` from the [releases](https://github.com/rlvphotoart/esp32-s3-touchscreen-aura-desk/releases) in AURA's firmware card; Wi-Fi and display settings are kept, and a failed start rolls back automatically. Upload an AURA image from Hearth's firmware card to switch back. Screens above are rendered from the release's real LVGL source with sample data.
 
 ## The current interface
 
