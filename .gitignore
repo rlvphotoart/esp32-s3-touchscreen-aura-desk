@@ -36,6 +36,16 @@ __pycache__/
 !/artifacts/readme-1.0.5/preview-your-data.png
 !/artifacts/readme-1.0.5/preview-settings-always-on.png
 !/artifacts/readme-1.0.5/browser-companion.png
+!/artifacts/hearth-1.0.4/
+/artifacts/hearth-1.0.4/*
+!/artifacts/hearth-1.0.4/door.png
+!/artifacts/hearth-1.0.4/house_due.png
+!/artifacts/hearth-1.0.4/house_shopping.png
+!/artifacts/hearth-1.0.4/network.png
+!/artifacts/hearth-1.0.4/devices.png
+!/artifacts/hearth-1.0.4/guest_qr.png
+!/artifacts/hearth-1.0.4/settings.png
+!/artifacts/hearth-1.0.4/door_night_outage.png
 *.raw
 *.partial
 *.pending
