@@ -12,6 +12,14 @@ AURA connects to your 2.4 GHz Wi-Fi router and puts the clock, weather, air qual
 | ---: | ---: | ---: | ---: |
 | **500** | **50** | **124** | **2** |
 
+## Also in this repository: Hearth Home
+
+**[Hearth Home](docs/HEARTH_HOME.md)** is a second firmware for the same board, made for the hallway instead of the desk: weather advice for leaving the house, the drive to work, a door checklist, bills, reminders and bin days, shopping and to-do lists, and a network guardian with uptime history, outages, a speed test, new-device alerts and a guest Wi-Fi QR code. It installs from AURA's browser companion without a cable and keeps your Wi-Fi and display settings. Current version **1.0.4**; source in [`firmware/HearthHome`](firmware/HearthHome).
+
+| Door | House | Network |
+| --- | --- | --- |
+| ![Hearth Home door screen](artifacts/hearth-1.0.4/door.png) | ![Hearth Home house screen](artifacts/hearth-1.0.4/house_due.png) | ![Hearth Home network screen](artifacts/hearth-1.0.4/network.png) |
+
 ## The current interface
 
 | Home — custom API readings at a glance | Your data — complete readings and update ages |

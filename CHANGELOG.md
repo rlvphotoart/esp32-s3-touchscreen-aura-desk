@@ -1,5 +1,12 @@
 # AURA Desk changes
 
+## Hearth Home 1.0.4 — new hallway firmware for the same board
+
+- Adds **Hearth Home** (`firmware/HearthHome`), an independent firmware built on AURA's board support, OTA layout, local HTTPS companion and settings storage. AURA Desk itself is unchanged.
+- Door screen with weather advice, typical drive time, a daily checklist and today's due items; House screen with bills, reminders, bin days, shopping and to-do lists; Network screen with availability history, outage log, on-device speed test, ARP device discovery and a guest Wi-Fi QR code; night mode.
+- Browser companion for all household data, commute, device names, guest network and updates; paired browsers survive software restarts.
+- Adds `scripts/build_hearth.sh`, `scripts/render_hearth_ui.sh`, `scripts/flash_hearth_usb_mac.sh`, host tests in `tests/hearth/` and reviewed fixture screenshots in `artifacts/hearth-1.0.4/`. See [docs/HEARTH_HOME.md](docs/HEARTH_HOME.md) for validation and known limits.
+
 ## 1.0.7 — Automatic API endpoint and field completion
 
 - Selecting a ready-to-use service immediately fills its matching or first installed reading, including the public HTTPS address and JSON field. Save remains explicit; Use is available to reapply the reading.
